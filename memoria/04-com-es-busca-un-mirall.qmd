@@ -71,13 +71,35 @@ Hi va haver dues sorpreses. La primera, que les lligues no fan servir les mateix
 
 El filtre canvia una quarta part dels miralls del top 3. Amb la segona versió, el mateix jugador es troba a si mateix en primer lloc el 64% de les vegades, i al top 3, el 81-85%. Cal llegir aquesta millora amb prudència, però: un filtre d'alçada sempre ajuda en aquesta prova, perquè el mateix jugador fa la mateixa alçada a les dues lligues. El motiu de fons del filtre no és el número, sinó que els miralls tinguin sentit per a qui coneix el bàsquet.
 
+## Tercera versió: la mirada de qui coneix el bàsquet
+
+La prova del mirall perfecte donava bons números, però no responia la pregunta important: els miralls convencen algú que coneix el bàsquet? Per saber-ho vaig fer una petita aplicació web. Mostra un jugador triat a l'atzar i els seus tres miralls, només amb les estadístiques per partit de sempre (punts, rebots, assistències...). Els miralls surten barrejats, amb les lletres A, B i C, perquè qui valora no sàpiga quin ha quedat primer. Cada mirall es valora com a Bo, Dubtós o Dolent, amb un comentari si cal.
+
+Amb en Jan Sanglas, un amic amb molt de criteri de bàsquet, hem valorat 300 miralls de 96 jugadors. El 55% són bons, el 27% dubtosos i el 18% dolents: més de la meitat convencen, i menys d'un de cada cinc no té sentit.
+
+Hi va haver tres sorpreses:
+
+- **L'ordre no importa.** El primer mirall no surt millor valorat que el tercer. Les diferències de distància dins del top 3 són massa petites perquè es notin. Per això té sentit presentar-los com tres propostes equivalents, i no com un rànquing.
+- **La distància tampoc.** Que un mirall estigui més a prop o més lluny diu poc sobre si serà bo o dolent. Només destaca una diferència: el percentatge de triples. Quan un és bon tirador i l'altre no, el mirall sol ser dolent.
+- **Qui valora també compta.** Jo poso pitjor nota als miralls dels jugadors de l'ACB que als de l'Euroliga; en Jan, no. Conec millor l'ACB, i quan coneixes bé un jugador, et costa més acceptar-ne un mirall.
+
+El més útil van ser els comentaris dels miralls dolents. Gairebé tots es poden agrupar en quatre motius: posicions diferents (un interior com a mirall d'un aler), un tirador especialista com a mirall d'un jugador complet, l'atletisme ("molt més atlètic que Willy", vaig escriure sobre Moses Wright) i qui té la pilota a les mans.
+
+Amb això vaig fer una tercera versió amb tres canvis:
+
+- **El percentatge de triples passa a l'estil.** Ser tirador descriu com juga un jugador, no només com de bé ho fa. Per això el percentatge de triples (encongit) passa del nivell a la dieta de tir. Abans va passar la prova de sempre: el mateix jugador hi té un valor molt semblant a les dues lligues.
+- **Alers i interiors, només si fan la mateixa alçada.** Un aler pot tenir com a mirall un interior només si la diferència d'alçada és de 4 centímetres com a molt.
+- **Una correcció.** Edy Tavares sortia com a mirall de Walter Tavares. És el mateix jugador, amb un nom diferent a cada lliga, i l'emparellament per noms no ho va detectar. Ara hi ha una llista d'excepcions manuals.
+
+La tercera versió canvia l'11% dels miralls. Dels que ja havíem valorat, desapareixen una quarta part dels dolents i només un de cada deu dels bons. És una millora modesta, i té algun cost: Tornike Shengelia i Filip Petrusev, que eren un bon mirall l'un de l'altre, ara queden separats pel filtre d'alçada. Els miralls dolents que queden tenen a veure sobretot amb l'atletisme i amb qui té la pilota, dues coses que les estadístiques de partit no capturen bé. És una limitació del projecte.
+
 ## Alguns miralls
 
 Aquests són alguns dels resultats de la segona versió, amb la temporada regular 2025-26:
 
 - **Facu Campazzo:** a l'Euroliga, els que més s'assemblen al Campazzo de l'ACB són Chris Jones, Matthew Strazel i McKinley Wright IV. A l'ACB, els que més s'assemblen al Campazzo de l'Euroliga són Kendrick Perry, Harald Frey i Raul Neto.
 - **Michael Forrest:** el seu mirall a l'Euroliga és Carsen Edwards, un altre anotador exterior amb molt de pes a l'atac.
-- **Nadir Hifi**, el jugador amb més pes a l'atac de l'Euroliga, té com a miralls a l'ACB Michael Forrest, Ricky Rubio i David DeJulius. El segon és discutible: Rubio és més creador que anotador.
+- **Nadir Hifi**, el jugador amb més pes a l'atac de l'Euroliga, té com a miralls a l'ACB Michael Forrest, Ricky Rubio i David DeJulius. El segon és discutible: Rubio és més creador que anotador. A la tercera versió, Rubio ja no hi surt i el seu lloc l'ocupa Marcelinho Huertas.
 - **Dani Pérez:** a l'Euroliga, Niccolò Mannion, Tamir Blatt i Juani Marcos.
 - **Sasha Vezenkov:** a l'ACB, Mario Hezonja, Álex Reyes i Trey Lyles.
 
@@ -89,20 +111,24 @@ En general els resultats tenen sentit, tot i que n'hi ha que es podrien afinar, 
 - **Però saber què mesura la prova.** Un filtre d'alçada sempre la millora; per decidir-ne el marge, compta més el criteri de bàsquet.
 - **El més simple pot ser el millor.** Mahalanobis i la PCA són més sofisticats, però aquí funcionen pitjor i costen més d'explicar.
 - **Mirar els resultats un per un.** Les xifres globals eren bones, però només mirant casos concrets vaig descobrir l'error dels noms i els miralls de base contra pivot.
-- **Un mirall és una proposta, no una veritat.** Per això en mostro tres, i no un de sol.
+- **Preguntar a qui en sap.** Les valoracions, i sobretot els comentaris, han explicat més coses dels errors del motor que qualsevol xifra global.
+- **Un mirall és una proposta, no una veritat.** Per això en mostro tres, i no un de sol, i l'ordre entre ells no és important.
 
 Més endavant: com es tradueix el rendiment d'una lliga a l'altra.
 
 ::: {.callout-note collapse="true"}
 ## Per als curiosos: detalls tècnics
 
-- **Variables d'estil (12, en 5 dimensions):** Dieta de tir (triples / tirs de camp, tirs lliures / tirs de camp, faltes rebudes per 100 possessions); Creació (AST%, log(assistències / pèrdues), TOV% = 100 · pèrdues / (tirs de camp + 0,44 · tirs lliures + pèrdues)); Rebot (ORB%, rebots defensius per 100); Activitat defensiva (robatoris, taps i faltes comeses per 100); Pes a l'atac (*usage*). **Nivell (5):** TS% amb percentatges encongits, 3P% i TL% encongits, punts per 100 possessions i percentatge de minuts.
-- **Estabilitat de les variables noves** (correlació dels z-scores del mateix jugador a l'ACB i a l'Euroliga): faltes rebudes 0,83, TOV% 0,74, faltes comeses 0,69.
+- **Variables d'estil (13, en 5 dimensions; tercera versió):** Dieta de tir (triples / tirs de camp, tirs lliures / tirs de camp, faltes rebudes per 100 possessions, 3P% encongit); Creació (AST%, log(assistències / pèrdues), TOV% = 100 · pèrdues / (tirs de camp + 0,44 · tirs lliures + pèrdues)); Rebot (ORB%, rebots defensius per 100); Activitat defensiva (robatoris, taps i faltes comeses per 100); Pes a l'atac (*usage*). **Nivell (4):** TS% amb percentatges encongits, TL% encongit, punts per 100 possessions i percentatge de minuts. A la segona versió, el 3P% era al nivell.
+- **Estabilitat de les variables noves** (correlació dels z-scores del mateix jugador a l'ACB i a l'Euroliga): faltes rebudes 0,83, TOV% 0,74, faltes comeses 0,69; 3P% encongit 0,88 (tercera versió).
 - **Distància principal:** euclidiana ponderada sobre els z-scores. El pes de cada variable és 1 / (nombre de variables de la seva dimensió), i la distància es normalitza per la suma dels pesos. Distància total = 0,8 · d~estil~ + 0,2 · d~nivell~.
 - **Filtre (segona versió):** exclosos els parells exterior ↔ interior (Base i Escolta / Guard; Alero i Ala-pívot / Forward; Pívot / Center) i diferència d'alçada de més de 7 cm. Si un jugador té menys de 4 candidats, el seu marge s'amplia de 5 en 5 cm, només en la seva direcció. Amb 7 cm es permeten el 45% dels parells, i el filtre exclou el 26% dels miralls del top 3 sense filtre.
+- **Filtre (tercera versió):** a més, els parells aler ↔ interior només es permeten amb 4 cm de diferència d'alçada com a molt, encara que s'ampliï el marge. Es permeten el 41% dels parells, i el filtre exclou el 28,5% dels miralls del top 3 sense filtre.
 - **Mahalanobis:** covariància conjunta de les dues lligues (459 jugadors), aplicada amb la descomposició de Cholesky. **PCA:** sobre els z-scores d'estil, 5 components (81% de la variància). Coincidència del top 3 amb la distància de regle (només estil): Mahalanobis 45%, PCA 49%.
-- **Emparellament de jugadors:** (1) nom normalitzat (sense accents, en minúscules i amb les paraules ordenades); (2) cognom i inicial del nom dins dels quatre equips de totes dues competicions. En surten 71 jugadors, 47 dels quals superen el llindar a totes dues.
+- **Emparellament de jugadors:** (1) nom normalitzat (sense accents, en minúscules i amb les paraules ordenades); (2) cognom i inicial del nom dins dels quatre equips de totes dues competicions. (3) àlies manuals per als noms que no coincideixen (Edy / Walter Tavares). En surten 72 jugadors, 48 dels quals superen el llindar a totes dues.
 - **Validació:** posició del mateix jugador entre els candidats de l'altra lliga, en totes dues direccions.
+- **Validació de la tercera versió:** es troba a si mateix en 1r lloc el 56% (ACB → Euroliga) i el 67% (Euroliga → ACB) de les vegades, i al top 3, el 79% i el 85%.
+- **Valoracions (segona versió):** 300 miralls de 96 jugadors (Jofre 234, Jan Sanglas 66). Correlació de Spearman amb la puntuació (Bo = 1, Dubtós = 0,5, Dolent = 0): rang dins del top 3 −0,01 (p = 0,86); distància total −0,06 (p = 0,30); diferència de 3P% −0,19 (p = 0,001); diferència de taps −0,14; diferència d'alçada −0,12. Models ordinal i binari amb les sis dimensions: cap efecte clar. Dels miralls valorats, el v3 en treu el 26% dels dolents, el 12% dels dubtosos i l'11% dels bons.
 - **Dades noves:** plantilles de l'ACB (pàgina de plantilla de cada equip, temporada 2025-26) i de l'Euroliga (API pública, plantilla de cada club). 38 peticions en total.
-- **Codi i decisions:** `extract/plantilles_temporada.py`, `analysis/06_miralls.R`; decisions D24, D25 i D26 del registre.
+- **Codi i decisions:** `extract/plantilles_temporada.py`, `analysis/06_miralls.R`, `app/validacio/app.R` i `analysis/08` a `11`; decisions D24 a D28 del registre.
 :::
