@@ -1,22 +1,301 @@
-data_hora,valorador,versio,jugador_id,nom,lliga,lletra,rang,mirall_id,mirall_nom,valoracio,comentari,d_total
-2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,A,1,ACB_20210392,Josep Puerto,Bo,,0.548
-2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,B,3,ACB_30003969,Justin Mckoy,Bo,,0.552
-2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,C,2,ACB_30001214,Elias Valtonen,Bo,,0.55
-2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,A,3,EUR_009549,"CORDINIER, ISAIA",Bo,,0.537
-2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,B,1,EUR_007527,"BADIO, BRANCOU",Dubtós,"Et diria que Brancou Badio es molt mes defensiu, tot i aixi, el mirall es molt bo.",0.457
-2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,C,2,EUR_013380,"FOURNIER, EVAN",Bo,,0.524
-2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,A,3,EUR_012878,"WRIGHT, MOSES",Dolent,Molt mes atleic que Willy,0.697
-2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,B,2,EUR_011199,"NEBO, JOSH",Dolent,Molt mes atleic que Willy,0.692
-2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,C,1,EUR_013667,"FERNANDO, BRUNO",Bo,,0.618
-2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,A,3,EUR_011244,"DA SILVA, OSCAR",Dolent,Oscar Da Silva es molt mes exterior,0.82
-2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,B,1,EUR_005504,"BIRUTIS, LAURYNAS",Bo,,0.58
-2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,C,2,EUR_009733,"JEKIRI, TONYE",Bo,,0.767
-2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,A,2,ACB_20210914,Emanuel Cate,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes",0.843
-2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,B,3,ACB_30004910,Alex Len,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes",0.847
-2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,C,1,ACB_20212461,Tryggvi Hlinason,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes",0.842
-2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,A,3,ACB_20212174,Usman Garuba,Dubtós,,0.821
-2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,B,1,ACB_30003949,Kur Kuath,Bo,,0.77
-2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,C,2,ACB_30003367,Kostas Kostadinov,Dolent,,0.8
-2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,A,1,ACB_30001900,Darius Thompson,Dubtós,"Darius Thompsnon es molt mes generador es mes base, tot i que no tinfui mes assitencies",0.553
-2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,B,3,ACB_30000202,Matteo Spagnolo,Bo,,0.605
-2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,C,2,ACB_30000063,Jonathan Rousselle,Dolent,,0.561
+data_hora,valorador,versio,jugador_id,nom,lliga,lletra,rang,mirall_id,mirall_nom,valoracio,comentari
+2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,A,1,ACB_20210392,Josep Puerto,Bo,NA
+2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,B,3,ACB_30003969,Justin Mckoy,Bo,NA
+2026-11-19 15:11:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010316,"AJINCA, MELVIN",EUROLIGA,C,2,ACB_30001214,Elias Valtonen,Bo,NA
+2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,A,3,EUR_009549,"CORDINIER, ISAIA",Bo,NA
+2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,B,1,EUR_007527,"BADIO, BRANCOU",Dubtós,"Et diria que Brancou Badio es molt mes defensiu, tot i aixi, el mirall es molt bo."
+2026-11-19 15:12:32,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004878,Kobi Simmons,ACB,C,2,EUR_013380,"FOURNIER, EVAN",Bo,NA
+2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,A,3,EUR_012878,"WRIGHT, MOSES",Dolent,Molt mes atleic que Willy
+2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,B,2,EUR_011199,"NEBO, JOSH",Dolent,Molt mes atleic que Willy
+2026-11-19 15:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209187,Willy Hernangómez,ACB,C,1,EUR_013667,"FERNANDO, BRUNO",Bo,NA
+2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,A,3,EUR_011244,"DA SILVA, OSCAR",Dolent,Oscar Da Silva es molt mes exterior
+2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,B,1,EUR_005504,"BIRUTIS, LAURYNAS",Bo,NA
+2026-11-19 15:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003973,Neal Sako,ACB,C,2,EUR_009733,"JEKIRI, TONYE",Bo,NA
+2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,A,2,ACB_20210914,Emanuel Cate,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes"
+2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,B,3,ACB_30004910,Alex Len,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes"
+2026-11-19 15:14:20,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011196,"HALL, DONTA",EUROLIGA,C,1,ACB_20212461,Tryggvi Hlinason,Dubtós,"Es un bon mirall pero donta hall es molt mes atletic, pero molt mes"
+2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,A,3,ACB_20212174,Usman Garuba,Dubtós,NA
+2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,B,1,ACB_30003949,Kur Kuath,Bo,NA
+2026-11-19 15:14:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013383,"GABRIEL, WENYEN",EUROLIGA,C,2,ACB_30003367,Kostas Kostadinov,Dolent,NA
+2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,A,1,ACB_30001900,Darius Thompson,Dubtós,"Darius Thompsnon es molt mes generador es mes base, tot i que no tinfui mes assitencies"
+2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,B,3,ACB_30000202,Matteo Spagnolo,Bo,NA
+2026-11-19 15:15:52,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011204,"GRANT, JERIAN",EUROLIGA,C,2,ACB_30000063,Jonathan Rousselle,Dolent,NA
+2026-11-19 15:59:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204133,Álex Reyes,ACB,A,3,EUR_004088,"OSMAN, CEDI",Bo,NA
+2026-11-19 15:59:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204133,Álex Reyes,ACB,B,2,EUR_008987,"LEDAY, ZACH",Dolent,"No es tirador, almenys el perfil no es tant de tirador com Alex Reyes"
+2026-11-19 15:59:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204133,Álex Reyes,ACB,C,1,EUR_011217,"TAYLOR, KAMERON",Bo,Es bo pero no clarissim
+2026-11-19 16:00:15,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212244,Jordan Sakho,ACB,A,2,EUR_010545,"SAKO, NEAL",Bo,NA
+2026-11-19 16:00:15,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212244,Jordan Sakho,ACB,B,1,EUR_008072,"DIOP, KHALIFA",Bo,NA
+2026-11-19 16:00:15,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212244,Jordan Sakho,ACB,C,3,EUR_014011,"HOLMES, RICHAUN",Bo,NA
+2026-11-19 15:09:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,A,3,EUR_005504,"BIRUTIS, LAURYNAS",Bo,NA
+2026-11-19 15:09:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,B,2,EUR_005353,"YURTSEVEN, OMER",Bo,NA
+2026-11-19 15:09:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,C,1,EUR_005791,"TAVARES, WALTER",Bo,"No hauria de sortir, son el mateix jugador!"
+2026-11-19 15:17:58,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203955,Tornike Shengelia,ACB,A,1,EUR_011194,"PETRUSEV, FILIP",Bo,NA
+2026-11-19 15:17:58,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203955,Tornike Shengelia,ACB,B,2,EUR_007056,"BOOKER, DEVIN",Bo,NA
+2026-11-19 15:17:58,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203955,Tornike Shengelia,ACB,C,3,EUR_014117,"LYLES, TREY",Bo,NA
+2026-11-19 15:19:16,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203826,Dani Pérez,ACB,A,1,EUR_011064,"MANNION, NICCOLO",Dubtós,"Perfil més anotador, amb més volum de tir i % d'encert. Menys passador i menys creador de joc"
+2026-11-19 15:19:16,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203826,Dani Pérez,ACB,B,2,EUR_011193,"BLATT, TAMIR",Bo,NA
+2026-11-19 15:19:16,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20203826,Dani Pérez,ACB,C,3,EUR_009948,"MARCOS, JUANI",Bo,NA
+2026-11-19 15:21:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014213,"PAYNE, CAMERON",EUROLIGA,A,2,ACB_30003950,Braian Angola,Dubtós,Menys manejador
+2026-11-19 15:21:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014213,"PAYNE, CAMERON",EUROLIGA,B,3,ACB_20204124,Jaime Fernández,Bo,NA
+2026-11-19 15:21:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014213,"PAYNE, CAMERON",EUROLIGA,C,1,ACB_20211947,Nico Laprovittola,Bo,NA
+2026-11-19 15:23:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211947,Nico Laprovittola,ACB,A,1,EUR_014213,"PAYNE, CAMERON",Bo,NA
+2026-11-19 15:23:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211947,Nico Laprovittola,ACB,B,3,EUR_014163,"BUTLER, JARED",Bo,NA
+2026-11-19 15:23:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211947,Nico Laprovittola,ACB,C,2,EUR_014013,"WATSON, GLYNN",Dubtós,Molt més volum de pull up de mitja distància i menys volum de tir de 3
+2026-11-19 15:27:59,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,A,1,EUR_007866,"MITOGLOU, KONSTANTINOS",Bo,NA
+2026-11-19 15:27:59,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,B,3,EUR_014168,"KEY, BRAXTON",Dubtós,Braxton és molt més manejador i MOLT millor defensor!
+2026-11-19 15:27:59,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,C,2,EUR_008829,"PETERS, ALEC",Dubtós,"Molt més tirador, jugador sense pilota i pal baix"
+2026-11-19 17:26:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011078,"THOMPSON, DARIUS",EUROLIGA,A,1,ACB_20212941,Dylan Ennis,Dolent,"Dylan Ennis es molt mes anotador molt mes, toot i que promitja semblant de asistencia pero buf no tenen res a veure un en l'algtre"
+2026-11-19 17:26:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011078,"THOMPSON, DARIUS",EUROLIGA,B,2,ACB_30003991,Omari Moore,Dubtós,"Perfil bastant semblant, tot iq ue omari moore es mes un guard que pot fer el 2, daurius es mes un base pur"
+2026-11-19 17:26:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011078,"THOMPSON, DARIUS",EUROLIGA,C,3,ACB_30000107,Brancou Badio,Dubtós,"Semblants pero igual que omari moore, brnacou es mes al dos i molt mes defensiu"
+2026-11-19 17:26:57,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003936,Joel Soriano,ACB,A,2,EUR_013667,"FERNANDO, BRUNO",Bo,NA
+2026-11-19 17:26:57,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003936,Joel Soriano,ACB,B,3,EUR_014014,"VAUTIER, BASTIEN",Dubtós,No el conec
+2026-11-19 17:26:57,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003936,Joel Soriano,ACB,C,1,EUR_014011,"HOLMES, RICHAUN",Bo,NA
+2026-11-19 17:27:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013389,"LEE, SABEN",EUROLIGA,A,1,ACB_30005189,Eli Brooks,Bo,NA
+2026-11-19 17:27:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013389,"LEE, SABEN",EUROLIGA,B,2,ACB_30003914,James Batemon,Bo,NA
+2026-11-19 17:27:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013389,"LEE, SABEN",EUROLIGA,C,3,ACB_30001171,Trae Bell-Haynes,Bo,NA
+2026-11-19 17:28:05,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011194,"PETRUSEV, FILIP",EUROLIGA,A,2,ACB_20210659,Giorgi Shermadini,Dolent,"Gens, petrusev es molt mes mobil"
+2026-11-19 17:28:05,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011194,"PETRUSEV, FILIP",EUROLIGA,B,1,ACB_20203955,Tornike Shengelia,Bo,NA
+2026-11-19 17:28:05,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011194,"PETRUSEV, FILIP",EUROLIGA,C,3,ACB_30002719,Gyorgy Goloman,Dubtós,"Lo mateix que em shermadini tot i que una mica menys, Molt mes mobil petrusev"
+2026-11-19 17:28:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,A,1,ACB_20203955,Tornike Shengelia,Bo,NA
+2026-11-19 17:28:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,B,3,ACB_30000138,Juan Fernández,Dubtós,NA
+2026-11-19 17:28:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,C,2,ACB_30003994,Louis Olinde,Bo,NA
+2026-11-19 17:30:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211754,Pep Busquets,ACB,A,3,EUR_011231,"BLOSSOMGAME, JARON",Bo,NA
+2026-11-19 17:30:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211754,Pep Busquets,ACB,B,1,EUR_011836,"MIKE, ISIAHA",Dubtós,No el conec
+2026-11-19 17:30:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211754,Pep Busquets,ACB,C,2,EUR_011217,"TAYLOR, KAMERON",Dubtós,Kam Tayolr es com la versio premium de busquets
+2026-11-19 17:30:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014009,"STEVENS, LAMAR",EUROLIGA,A,3,ACB_20212441,Miquel Salvó,Bo,NA
+2026-11-19 17:30:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014009,"STEVENS, LAMAR",EUROLIGA,B,1,ACB_30001214,Elias Valtonen,Bo,NA
+2026-11-19 17:30:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014009,"STEVENS, LAMAR",EUROLIGA,C,2,ACB_30000049,Melvin Ejim,Bo,NA
+2026-11-19 18:29:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001949,Jan Vesely,ACB,A,2,EUR_011051,"SMAILAGIC, ALEN",Bo,NA
+2026-11-19 18:29:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001949,Jan Vesely,ACB,B,3,EUR_008962,"HAYES-DAVIS, NIGEL",Dolent,No tenen res a veure
+2026-11-19 18:29:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001949,Jan Vesely,ACB,C,1,EUR_010581,"OSETKOWSKI, DYLAN",Dolent,"Es un 4 tirador, res a veure"
+2026-11-21 13:33:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005322,Patty Mills,ACB,A,3,EUR_012585,"MORGAN, MATTHEW",Dubtós,NA
+2026-11-21 13:33:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005322,Patty Mills,ACB,B,1,EUR_011987,"EDWARDS, CARSEN",Bo,NA
+2026-11-21 13:33:17,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005322,Patty Mills,ACB,C,2,EUR_012640,"HIFI, NADIR",Bo,NA
+2026-12-01 14:42:00,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012738,"REUVERS, NATHAN",EUROLIGA,A,2,ACB_20212399,Mike Tobey,Bo,NA
+2026-12-01 14:42:00,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012738,"REUVERS, NATHAN",EUROLIGA,B,1,ACB_30000192,Martin Krampelj,Dubtós,NA
+2026-12-01 14:42:00,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012738,"REUVERS, NATHAN",EUROLIGA,C,3,ACB_30003922,Henri Drell,Dolent,NA
+2026-12-01 14:44:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007993,"M'BAYE, AMATH",EUROLIGA,A,1,ACB_30003980,Gabriele Procida,Bo,NA
+2026-12-01 14:44:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007993,"M'BAYE, AMATH",EUROLIGA,B,2,ACB_30001214,Elias Valtonen,Bo,NA
+2026-12-01 14:44:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007993,"M'BAYE, AMATH",EUROLIGA,C,3,ACB_30004008,Mark Hughes,Dubtós,NA
+2026-12-01 14:44:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001243,Rafael Villar,ACB,A,2,EUR_006739,"PAJOLA, ALESSANDRO",Bo,NA
+2026-12-01 14:44:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001243,Rafael Villar,ACB,B,1,EUR_009513,"HOLLATZ, JUSTUS",Dubtós,No ho conec
+2026-12-01 14:44:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001243,Rafael Villar,ACB,C,3,EUR_001844,"HACKETT, DANIEL",Bo,Daniel Hackett seria la versio premium
+2026-12-01 14:45:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011193,"BLATT, TAMIR",EUROLIGA,A,2,ACB_20203826,Dani Pérez,Bo,NA
+2026-12-01 14:45:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011193,"BLATT, TAMIR",EUROLIGA,B,1,ACB_20200243,Ferran Bassas,Bo,NA
+2026-12-01 14:45:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011193,"BLATT, TAMIR",EUROLIGA,C,3,ACB_30003939,Otis Livingston,Dubtós,Molt mes anotador que no pas generador. Pero si es prou bo.
+2026-12-01 14:45:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210501,Mario Hezonja,ACB,A,2,EUR_012080,"LUWAWU-CABARROT, TIMOTHE",Dubtós,Mes aler que no pas alapivot pero si es bo.
+2026-12-01 14:45:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210501,Mario Hezonja,ACB,B,1,EUR_013363,"NWORA, JORDAN",Bo,NA
+2026-12-01 14:45:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210501,Mario Hezonja,ACB,C,3,EUR_003469,"VEZENKOV, SASHA",Bo,NA
+2026-12-01 14:46:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012788,"OTURU, DAN",EUROLIGA,A,3,ACB_20211460,Atoumane Diagne,Dubtós,No tan mobils.
+2026-12-01 14:46:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012788,"OTURU, DAN",EUROLIGA,B,2,ACB_30004910,Alex Len,Dubtós,No tan mobils.
+2026-12-01 14:46:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012788,"OTURU, DAN",EUROLIGA,C,1,ACB_30003949,Kur Kuath,Bo,NA
+2026-12-01 14:46:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013363,"NWORA, JORDAN",EUROLIGA,A,2,ACB_20210501,Mario Hezonja,Bo,NA
+2026-12-01 14:46:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013363,"NWORA, JORDAN",EUROLIGA,B,1,ACB_30003977,Will Clyburn,Bo,NA
+2026-12-01 14:46:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013363,"NWORA, JORDAN",EUROLIGA,C,3,ACB_30001332,Agustín Ubal,Dolent,Res a veure
+2026-12-01 14:46:34,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011286,"BACON, DWAYNE",EUROLIGA,A,1,ACB_20212984,Darrun Hilliard,Bo,NA
+2026-12-01 14:46:34,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011286,"BACON, DWAYNE",EUROLIGA,B,3,ACB_30001332,Agustín Ubal,Dolent,NA
+2026-12-01 14:46:34,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011286,"BACON, DWAYNE",EUROLIGA,C,2,ACB_20210918,Santi Yusta,Bo,NA
+2026-12-01 14:47:14,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,A,1,EUR_007866,"MITOGLOU, KONSTANTINOS",Bo,NA
+2026-12-01 14:47:14,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,B,2,EUR_008829,"PETERS, ALEC",Dolent,Alec Peters molt mes tirador i aamb molt mes talent ofensiu.
+2026-12-01 14:47:14,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000138,Juan Fernández,ACB,C,3,EUR_014168,"KEY, BRAXTON",Dolent,Molt mes bon defensor Braxton que no pas Juan
+2026-12-01 14:47:49,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011231,"BLOSSOMGAME, JARON",EUROLIGA,A,1,ACB_20211754,Pep Busquets,Bo,NA
+2026-12-01 14:47:49,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011231,"BLOSSOMGAME, JARON",EUROLIGA,B,2,ACB_20210335,Sergi Martínez,Bo,NA
+2026-12-01 14:47:49,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011231,"BLOSSOMGAME, JARON",EUROLIGA,C,3,ACB_20212265,Joel Parra,Bo,NA
+2026-12-01 14:48:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014124,"HORTON TUCKER, TALEN",EUROLIGA,A,2,ACB_20210918,Santi Yusta,Bo,NA
+2026-12-01 14:48:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014124,"HORTON TUCKER, TALEN",EUROLIGA,B,3,ACB_30003992,Isaiah Wong,Bo,NA
+2026-12-01 14:48:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014124,"HORTON TUCKER, TALEN",EUROLIGA,C,1,ACB_30003351,Timothé Luwawu-Cabarrot,Dubtós,Es mes gros en Luwabu no els acabo de veure del tot pero si bastant ni tan mal
+2026-12-01 14:48:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003505,Amida Brimah,ACB,A,3,EUR_008072,"DIOP, KHALIFA",Bo,NA
+2026-12-01 14:48:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003505,Amida Brimah,ACB,B,2,EUR_007182,"BIRCH, KHEM",Bo,NA
+2026-12-01 14:48:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003505,Amida Brimah,ACB,C,1,EUR_014011,"HOLMES, RICHAUN",Dubtós,NA
+2026-12-01 14:49:28,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004014,Mamadi Diakite,ACB,A,2,EUR_008192,"TUBELIS, AZUOLAS",Dubtós,No elconec
+2026-12-01 14:49:28,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004014,Mamadi Diakite,ACB,B,1,EUR_004132,"THEIS, DANIEL",Dubtós,"Si que em cuadra, pero daniel theis pot tirar i mamadi no.A mes mamdi es molt mes atletic."
+2026-12-01 14:49:28,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004014,Mamadi Diakite,ACB,C,3,EUR_012738,"REUVERS, NATHAN",Dolent,NA
+2026-12-01 14:50:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006435,"LAPROVITTOLA, NICOLAS",EUROLIGA,A,1,ACB_30001171,Trae Bell-Haynes,Bo,NA
+2026-12-01 14:50:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006435,"LAPROVITTOLA, NICOLAS",EUROLIGA,B,2,ACB_20209470,Lluís Costa,Bo,NA
+2026-12-01 14:50:02,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006435,"LAPROVITTOLA, NICOLAS",EUROLIGA,C,3,ACB_20209859,Raul Neto,Bo,NA
+2026-12-01 14:51:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_002100,"DE COLO, NANDO",EUROLIGA,A,3,ACB_30003979,Theo Maledon,Bo,NA
+2026-12-01 14:51:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_002100,"DE COLO, NANDO",EUROLIGA,B,2,ACB_30003408,Trent Forrest,Bo,NA
+2026-12-01 14:51:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_002100,"DE COLO, NANDO",EUROLIGA,C,1,ACB_30003966,Chris Duarte,Dolent,NA
+2026-12-01 14:51:56,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014127,"BRISSETT, O'SHAE J",EUROLIGA,A,1,ACB_20212265,Joel Parra,Bo,NA
+2026-12-01 14:51:56,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014127,"BRISSETT, O'SHAE J",EUROLIGA,B,2,ACB_30002043,William Howard,Dubtós,NA
+2026-12-01 14:51:56,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014127,"BRISSETT, O'SHAE J",EUROLIGA,C,3,ACB_30003994,Louis Olinde,Bo,NA
+2026-12-01 14:52:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005189,Eli Brooks,ACB,A,3,EUR_010568,"JONES, CHRIS",Bo,NA
+2026-12-01 14:52:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005189,Eli Brooks,ACB,B,2,EUR_011247,"FELIZ, ANDRES",Dolent,NA
+2026-12-01 14:52:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30005189,Eli Brooks,ACB,C,1,EUR_007032,"LO, MAODO",Bo,NA
+2026-12-01 14:52:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002724,Nate Reuvers,ACB,A,3,EUR_011219,"SORKIN, ROMAN",Bo,NA
+2026-12-01 14:52:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002724,Nate Reuvers,ACB,B,2,EUR_011051,"SMAILAGIC, ALEN",Bo,NA
+2026-12-01 14:52:41,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002724,Nate Reuvers,ACB,C,1,EUR_008192,"TUBELIS, AZUOLAS",Bo,NA
+2026-12-01 14:53:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000032,Matt Costello,ACB,A,2,EUR_014134,"NORRIS, MILES",Dolent,NA
+2026-12-01 14:53:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000032,Matt Costello,ACB,B,1,EUR_014006,"OKEKE, CHUMA",Dubtós,NA
+2026-12-01 14:53:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000032,Matt Costello,ACB,C,3,EUR_009664,"WILLIS, DEREK",Dolent,NA
+2026-12-01 14:55:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212984,Darrun Hilliard,ACB,A,3,EUR_007527,"BADIO, BRANCOU",Bo,NA
+2026-12-01 14:55:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212984,Darrun Hilliard,ACB,B,2,EUR_012774,"NUNN, KENDRICK",Bo,NA
+2026-12-01 14:55:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212984,Darrun Hilliard,ACB,C,1,EUR_002580,"MICIC, VASILIJE",Bo,NA
+2026-12-01 14:56:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211887,Arturs Kurucs,ACB,A,1,EUR_004761,"MARINKOVIC, VANJA",Dolent,NA
+2026-12-01 14:56:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211887,Arturs Kurucs,ACB,B,2,EUR_010431,"MORGAN, JEREMY",Dubtós,No el conec
+2026-12-01 14:56:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211887,Arturs Kurucs,ACB,C,3,EUR_003526,"LIGHTY, DAVID",Dubtós,No el conec
+2026-12-01 14:56:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000925,"VESELY, JAN",EUROLIGA,A,1,ACB_30004002,Bakary Dibba,Dolent,NA
+2026-12-01 14:56:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000925,"VESELY, JAN",EUROLIGA,B,2,ACB_20212399,Mike Tobey,Bo,NA
+2026-12-01 14:56:21,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000925,"VESELY, JAN",EUROLIGA,C,3,ACB_30003922,Henri Drell,Dolent,NA
+2026-12-01 14:56:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001957,Markus Howard,ACB,A,2,EUR_011987,"EDWARDS, CARSEN",Bo,NA
+2026-12-01 14:56:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001957,Markus Howard,ACB,B,3,EUR_014013,"WATSON, GLYNN",Dubtós,No el conec
+2026-12-01 14:56:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001957,Markus Howard,ACB,C,1,EUR_007200,"LARKIN, SHANE",Bo,NA
+2026-12-01 14:56:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006540,"MUSA, DZANAN",EUROLIGA,A,3,ACB_30003977,Will Clyburn,Bo,NA
+2026-12-01 14:56:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006540,"MUSA, DZANAN",EUROLIGA,B,1,ACB_20210918,Santi Yusta,Bo,NA
+2026-12-01 14:56:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006540,"MUSA, DZANAN",EUROLIGA,C,2,ACB_20203955,Tornike Shengelia,Dolent,NA
+2026-12-01 14:57:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009048,"MILLER-MCINTYRE, CODI",EUROLIGA,A,1,ACB_20212941,Dylan Ennis,Dubtós,NA
+2026-12-01 14:57:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009048,"MILLER-MCINTYRE, CODI",EUROLIGA,B,3,ACB_30003403,Joaquín Rodríguez,Bo,NA
+2026-12-01 14:57:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009048,"MILLER-MCINTYRE, CODI",EUROLIGA,C,2,ACB_20212431,Dominik Mavra,Bo,Bonissim
+2026-12-01 14:57:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000796,"MIROTIC, NIKOLA",EUROLIGA,A,1,ACB_30004061,Trey Lyles,Bo,NA
+2026-12-01 14:57:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000796,"MIROTIC, NIKOLA",EUROLIGA,B,2,ACB_30003977,Will Clyburn,Dubtós,No es tant interior com nikola pero si que es una bona comparacio
+2026-12-01 14:57:38,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000796,"MIROTIC, NIKOLA",EUROLIGA,C,3,ACB_30000049,Melvin Ejim,Bo,NA
+2026-12-01 14:57:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009862,"PUNTER, KEVIN",EUROLIGA,A,3,ACB_30003944,Justin Jaworski,Bo,NA
+2026-12-01 14:57:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009862,"PUNTER, KEVIN",EUROLIGA,B,2,ACB_30001331,Gonzalo Corbalán,Bo,NA
+2026-12-01 14:57:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009862,"PUNTER, KEVIN",EUROLIGA,C,1,ACB_30003415,Cameron Hunt,Bo,NA
+2026-12-01 14:58:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003398,Harald Frey,ACB,A,3,EUR_014152,"SIMMONS, KOBI",Dubtós,NA
+2026-12-01 14:58:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003398,Harald Frey,ACB,B,1,EUR_001926,"SLOUKAS, KOSTAS",Dubtós,NA
+2026-12-01 14:58:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003398,Harald Frey,ACB,C,2,EUR_008099,"STRAZEL, MATTHEW",Bo,NA
+2026-12-01 14:58:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212905,Khalifa Diop,ACB,A,1,EUR_014102,"JONES, KAI",Dubtós,Molt mes atletic Kai Jones
+2026-12-01 14:58:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212905,Khalifa Diop,ACB,B,2,EUR_012403,"FAYE, MOUHAMED",Dubtós,N o el conex la veritat
+2026-12-01 14:58:26,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212905,Khalifa Diop,ACB,C,3,EUR_012618,"MASSA, BODIAN",Bo,NA
+2026-12-01 15:01:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202172,Ante Tomic,ACB,A,3,EUR_009733,"JEKIRI, TONYE",Bo,NA
+2026-12-01 15:01:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202172,Ante Tomic,ACB,B,1,EUR_004887,"POIRIER, VINCENT",Dubtós,NA
+2026-12-01 15:01:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202172,Ante Tomic,ACB,C,2,EUR_011194,"PETRUSEV, FILIP",Dolent,NA
+2026-12-01 15:01:29,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_TGB,"LLULL, SERGIO",EUROLIGA,A,1,ACB_20210498,Ludde Hakanson,Dubtós,NA
+2026-12-01 15:01:29,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_TGB,"LLULL, SERGIO",EUROLIGA,B,3,ACB_20212972,Bruno Fitipaldo,Bo,NA
+2026-12-01 15:01:29,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_TGB,"LLULL, SERGIO",EUROLIGA,C,2,ACB_30000287,Kassius Robertson,Bo,NA
+2026-12-01 15:01:44,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005713,"KURUCS, RODIONS",EUROLIGA,A,1,ACB_30003994,Louis Olinde,Bo,NA
+2026-12-01 15:01:44,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005713,"KURUCS, RODIONS",EUROLIGA,B,3,ACB_30003367,Kostas Kostadinov,Bo,NA
+2026-12-01 15:01:44,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005713,"KURUCS, RODIONS",EUROLIGA,C,2,ACB_20212139,Millán Jiménez,Dolent,NA
+2026-12-01 15:02:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013380,"FOURNIER, EVAN",EUROLIGA,A,1,ACB_20212984,Darrun Hilliard,Bo,NA
+2026-12-01 15:02:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013380,"FOURNIER, EVAN",EUROLIGA,B,3,ACB_30004878,Kobi Simmons,Bo,NA
+2026-12-01 15:02:03,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013380,"FOURNIER, EVAN",EUROLIGA,C,2,ACB_30003361,Kevin Punter,Bo,NA
+2026-12-01 15:02:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004002,Bakary Dibba,ACB,A,2,EUR_010581,"OSETKOWSKI, DYLAN",Dolent,NA
+2026-12-01 15:02:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004002,Bakary Dibba,ACB,B,3,EUR_011927,"SLEVA, DUSTIN",Dolent,NA
+2026-12-01 15:02:16,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004002,Bakary Dibba,ACB,C,1,EUR_000925,"VESELY, JAN",Dolent,NA
+2026-12-01 15:03:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_003983,"AVRAMOVIC, ALEKSA",EUROLIGA,A,3,ACB_30000514,Jean Montero,Bo,Aleksa molt mes defensiu. Es un bon mirall pero.
+2026-12-01 15:03:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_003983,"AVRAMOVIC, ALEKSA",EUROLIGA,B,2,ACB_30005191,Jassel Perez,Bo,Aleksa molt mes defensiu. Es un bon mirall pero.
+2026-12-01 15:03:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_003983,"AVRAMOVIC, ALEKSA",EUROLIGA,C,1,ACB_20204124,Jaime Fernández,Bo,Aleksa molt mes defensiu. Es un bon mirall pero.
+2026-12-01 15:03:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007630,"GARUBA, USMAN",EUROLIGA,A,2,ACB_30001954,Ethan Happ,Bo,NA
+2026-12-01 15:03:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007630,"GARUBA, USMAN",EUROLIGA,B,1,ACB_30000479,Yannick Nzosa,Dubtós,NA
+2026-12-01 15:03:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007630,"GARUBA, USMAN",EUROLIGA,C,3,ACB_30003949,Kur Kuath,Bo,NA
+2026-12-01 15:03:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005504,"BIRUTIS, LAURYNAS",EUROLIGA,A,3,ACB_20210914,Emanuel Cate,Bo,NA
+2026-12-01 15:03:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005504,"BIRUTIS, LAURYNAS",EUROLIGA,B,2,ACB_30003949,Kur Kuath,Dubtós,NA
+2026-12-01 15:03:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005504,"BIRUTIS, LAURYNAS",EUROLIGA,C,1,ACB_30003973,Neal Sako,Bo,NA
+2026-12-01 15:03:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209919,Darío Brizuela,ACB,A,2,EUR_007527,"BADIO, BRANCOU",Dolent,NA
+2026-12-01 15:03:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209919,Darío Brizuela,ACB,B,3,EUR_013378,"RATHAN-MAYES, XAVIER",Bo,NA
+2026-12-01 15:03:47,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209919,Darío Brizuela,ACB,C,1,EUR_014013,"WATSON, GLYNN",Dubtós,no el conec
+2026-12-01 15:04:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004910,Alex Len,ACB,A,1,EUR_005353,"YURTSEVEN, OMER",Bo,NA
+2026-12-01 15:04:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004910,Alex Len,ACB,B,2,EUR_013374,"DIOUF, MOUHAMET",Bo,NA
+2026-12-01 15:04:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30004910,Alex Len,ACB,C,3,EUR_014108,"DIARRA, ALIOU",Dubtós,No el conec
+2026-12-01 15:04:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010781,"LUNDBERG, IFFE",EUROLIGA,A,1,ACB_30003991,Omari Moore,Bo,NA
+2026-12-01 15:04:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010781,"LUNDBERG, IFFE",EUROLIGA,B,3,ACB_30004013,Margiris Normantas,Dubtós,No el conec
+2026-12-01 15:04:22,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_010781,"LUNDBERG, IFFE",EUROLIGA,C,2,ACB_20212941,Dylan Ennis,Bo,NA
+2026-12-01 15:05:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005791,"TAVARES, WALTER",EUROLIGA,A,2,ACB_20212461,Tryggvi Hlinason,Bo,NA
+2026-12-01 15:05:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005791,"TAVARES, WALTER",EUROLIGA,B,1,ACB_20209407,Edy Tavares,Bo,Es el mateix!
+2026-12-01 15:05:06,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_005791,"TAVARES, WALTER",EUROLIGA,C,3,ACB_30004910,Alex Len,Bo,NA
+2026-12-01 15:05:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202164,Pierre Oriola,ACB,A,2,EUR_004132,"THEIS, DANIEL",Bo,Bonissim
+2026-12-01 15:05:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202164,Pierre Oriola,ACB,B,1,EUR_011194,"PETRUSEV, FILIP",Dolent,No
+2026-12-01 15:05:19,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20202164,Pierre Oriola,ACB,C,3,EUR_007056,"BOOKER, DEVIN",Bo,NA
+2026-12-01 15:05:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014011,"HOLMES, RICHAUN",EUROLIGA,A,3,ACB_30000194,Dragan Apic,Bo,NA
+2026-12-01 15:05:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014011,"HOLMES, RICHAUN",EUROLIGA,B,2,ACB_30003936,Joel Soriano,Bo,NA
+2026-12-01 15:05:50,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_014011,"HOLMES, RICHAUN",EUROLIGA,C,1,ACB_20212244,Jordan Sakho,Bo,NA
+2026-12-01 20:02:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000848,"NEDOVIC, NEMANJA",EUROLIGA,A,1,ACB_30001169,Tyler Kalinoski,Dolent,"Kalinoski és només un tirador executor, surt d'indirectes, tirs spot up, però no un manejador ni botador"
+2026-12-01 20:02:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000848,"NEDOVIC, NEMANJA",EUROLIGA,B,3,ACB_30001900,Darius Thompson,Dubtós,"Thompson és molt més manjeador, un base que crea joc pels altres, molt millor jugant PnR"
+2026-12-01 20:02:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_000848,"NEDOVIC, NEMANJA",EUROLIGA,C,2,ACB_30002716,David Kramer,Dubtós,Similar tot i que Kramer és algo més finalitzador i té menys la bola a les mans
+2026-12-01 20:44:33,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,A,3,EUR_014115,"MOORE, OMARI",Dubtós,"Perfil molt més anotador i sobre tot, molt menys generador"
+2026-12-01 20:44:33,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,B,1,EUR_KLT,"HEURTEL, THOMAS",Bo,NA
+2026-12-01 20:44:33,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,C,2,EUR_010568,"JONES, CHRIS",Bo,NA
+2026-12-01 20:45:19,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000053,Tyson Pérez,ACB,A,2,EUR_006835,"HOARD, JAYLEN",Bo,NA
+2026-12-01 20:45:19,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000053,Tyson Pérez,ACB,B,3,EUR_010319,"TRAORE, ARMEL",Dubtós,Traore és més 5 encara que similars
+2026-12-01 20:45:19,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000053,Tyson Pérez,ACB,C,1,EUR_008325,"KAMENJAS, KENAN",Dolent,"Kamenjas és un 5 pur, pal baix, Pick&Roll, etc. No pot jugar per fora, botar, ni tirar"
+2026-12-01 20:47:12,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012593,"ELLIS, QUINN",EUROLIGA,A,1,ACB_30000202,Matteo Spagnolo,Bo,NA
+2026-12-01 20:47:12,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012593,"ELLIS, QUINN",EUROLIGA,B,2,ACB_20202163,Tomas Satoransky,Dubtós,Quinn és molt més explosiu i anotador que Satoransky
+2026-12-01 20:47:12,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012593,"ELLIS, QUINN",EUROLIGA,C,3,ACB_30001114,Andrés Feliz,Dubtós,"Feliz és més anotador, menys generador"
+2026-12-01 20:48:06,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,A,2,ACB_30003994,Louis Olinde,Dubtós,Olinde és molt menys físic i més tir de 3
+2026-12-01 20:48:06,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,B,1,ACB_20203955,Tornike Shengelia,Dubtós,Tornike juga molt més 1x1 que Booker
+2026-12-01 20:48:06,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007056,"BOOKER, DEVIN",EUROLIGA,C,3,ACB_30000138,Juan Fernández,Bo,NA
+2026-12-01 20:48:24,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,A,1,EUR_005791,"TAVARES, WALTER",Dolent,Mateix Jugador
+2026-12-01 20:48:24,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,B,2,EUR_005353,"YURTSEVEN, OMER",Bo,NA
+2026-12-01 20:48:24,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20209407,Edy Tavares,ACB,C,3,EUR_005504,"BIRUTIS, LAURYNAS",Bo,NA
+2026-12-01 20:49:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001360,Sergio de Larrea,ACB,A,3,EUR_014115,"MOORE, OMARI",Dolent,"Sergio és un base mentres que Omari un escolta, Sergio més generador i físic, Omari més anotador i executor"
+2026-12-01 20:49:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001360,Sergio de Larrea,ACB,B,2,EUR_008985,"BOLMARO, LEANDRO",Bo,NA
+2026-12-01 20:49:00,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30001360,Sergio de Larrea,ACB,C,1,EUR_013367,"FORREST, TRENT",Dubtós,Trent és més anotador
+2026-12-01 20:49:38,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013369,"JONES, CARLIK",EUROLIGA,A,1,ACB_30000514,Jean Montero,Bo,NA
+2026-12-01 20:49:38,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013369,"JONES, CARLIK",EUROLIGA,B,3,ACB_30001171,Trae Bell-Haynes,Bo,NA
+2026-12-01 20:49:38,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_013369,"JONES, CARLIK",EUROLIGA,C,2,ACB_20204124,Jaime Fernández,Dubtós,Jaime és menys base
+2026-12-01 20:50:05,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009783,"COLSON, BONZIE",EUROLIGA,A,3,ACB_20212966,Stan Okoye,Bo,NA
+2026-12-01 20:50:05,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009783,"COLSON, BONZIE",EUROLIGA,B,2,ACB_20212265,Joel Parra,Bo,NA
+2026-12-01 20:50:05,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_009783,"COLSON, BONZIE",EUROLIGA,C,1,ACB_30000306,Rokas Giedraitis,Bo,NA
+2026-12-01 20:51:03,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004007,"DOBRIC, OGNJEN",EUROLIGA,A,3,ACB_30003980,Gabriele Procida,Dubtós,Procida és més físic i té més talent
+2026-12-01 20:51:03,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004007,"DOBRIC, OGNJEN",EUROLIGA,B,2,ACB_30003948,Myles Cale,Bo,NA
+2026-12-01 20:51:03,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004007,"DOBRIC, OGNJEN",EUROLIGA,C,1,ACB_20210392,Josep Puerto,Dolent,Josep és especialista tirador
+2026-12-01 20:51:35,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002695,Mihajlo Andric,ACB,A,1,EUR_004761,"MARINKOVIC, VANJA",Dubtós,NA
+2026-12-01 20:51:35,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002695,Mihajlo Andric,ACB,B,3,EUR_003733,"ABALDE, ALBERTO",Dolent,Abalde és un exterior i Andric un interior
+2026-12-01 20:51:35,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002695,Mihajlo Andric,ACB,C,2,EUR_001557,"GIFFEY, NIELS",Dubtós,NA
+2026-12-01 20:52:11,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006835,"HOARD, JAYLEN",EUROLIGA,A,2,ACB_30000049,Melvin Ejim,Dolent,"Perfil de joc molt diferente, Hoard és més atleta i té menys la bola a les mans. Ejim juga al pal baix i necessita més bola"
+2026-12-01 20:52:11,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006835,"HOARD, JAYLEN",EUROLIGA,B,3,ACB_20211129,Jaime Pradilla,Bo,NA
+2026-12-01 20:52:11,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_006835,"HOARD, JAYLEN",EUROLIGA,C,1,ACB_20212265,Joel Parra,Dubtós,Parra és més exterior i menys físic
+2026-12-01 20:52:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012687,"NIANG, SALIOU",EUROLIGA,A,3,ACB_30003987,Jermaine Samuels Jr,Dubtós,NA
+2026-12-01 20:52:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012687,"NIANG, SALIOU",EUROLIGA,B,1,ACB_30003367,Kostas Kostadinov,Bo,NA
+2026-12-01 20:52:29,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012687,"NIANG, SALIOU",EUROLIGA,C,2,ACB_20210254,Bojan Dubljevic,Dolent,Dubljevic és un pívot
+2026-12-01 20:53:02,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003406,Corey Walden,ACB,A,3,EUR_008173,"SPAGNOLO, MATTEO",Bo,NA
+2026-12-01 20:53:02,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003406,Corey Walden,ACB,B,2,EUR_010391,"WEILER-BABB, NICK",Dubtós,Weiler-Babb és més base i més tirador
+2026-12-01 20:53:02,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003406,Corey Walden,ACB,C,1,EUR_004866,"KALINIC, NIKOLA",Dolent,Kalinic és un aler o ala-pívot amb pal baix i Corey és jugador d'1x1
+2026-12-01 20:53:22,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012201,"MONEKE, CHIMA",EUROLIGA,A,2,ACB_30002444,Devin Robinson,Dolent,"Físicament molt difernet. Devin té molt menys la bola a les mans, és un finalitzador"
+2026-12-01 20:53:22,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012201,"MONEKE, CHIMA",EUROLIGA,B,1,ACB_30003420,Luka Bozic,Bo,NA
+2026-12-01 20:53:22,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_012201,"MONEKE, CHIMA",EUROLIGA,C,3,ACB_20211129,Jaime Pradilla,Dubtós,NA
+2026-12-01 20:53:40,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004887,"POIRIER, VINCENT",EUROLIGA,A,2,ACB_20212423,Simon Birgander,Dubtós,NA
+2026-12-01 20:53:40,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004887,"POIRIER, VINCENT",EUROLIGA,B,1,ACB_20210914,Emanuel Cate,Dubtós,NA
+2026-12-01 20:53:40,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_004887,"POIRIER, VINCENT",EUROLIGA,C,3,ACB_30003949,Kur Kuath,Bo,NA
+2026-12-01 20:56:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007027,"MALEDON, THEO",EUROLIGA,A,2,ACB_30001360,Sergio de Larrea,Dubtós,NA
+2026-12-01 20:56:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007027,"MALEDON, THEO",EUROLIGA,B,3,ACB_20212357,Melwin Pantzar,Bo,NA
+2026-12-01 20:56:07,Jan Sanglas,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_007027,"MALEDON, THEO",EUROLIGA,C,1,ACB_30003408,Trent Forrest,Bo,NA
+2026-12-02 14:10:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211625,Tim Abromaitis,ACB,A,3,EUR_009005,"DECK, GABRIEL",Dubtós,NA
+2026-12-02 14:10:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211625,Tim Abromaitis,ACB,B,2,EUR_007464,"PARRA, JOEL",Dubtós,NA
+2026-12-02 14:10:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211625,Tim Abromaitis,ACB,C,1,EUR_001288,"LUCIC, VLADIMIR",Bo,NA
+2026-12-02 14:11:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_001255,"PAPANIKOLAOU, KOSTAS",EUROLIGA,A,1,ACB_20202163,Tomas Satoransky,Dolent,NA
+2026-12-02 14:11:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_001255,"PAPANIKOLAOU, KOSTAS",EUROLIGA,B,3,ACB_20212139,Millán Jiménez,Bo,NA
+2026-12-02 14:11:07,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_001255,"PAPANIKOLAOU, KOSTAS",EUROLIGA,C,2,ACB_30005184,Gytis Radzevicius,Bo,NA
+2026-12-02 14:11:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002719,Gyorgy Goloman,ACB,A,2,EUR_011194,"PETRUSEV, FILIP",Dolent,NA
+2026-12-02 14:11:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002719,Gyorgy Goloman,ACB,B,1,EUR_011157,"MOTLEY, JOHNATHAN",Dubtós,No el conec la veritat
+2026-12-02 14:11:30,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002719,Gyorgy Goloman,ACB,C,3,EUR_004132,"THEIS, DANIEL",Bo,NA
+2026-12-02 14:11:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211460,Atoumane Diagne,ACB,A,3,EUR_005353,"YURTSEVEN, OMER",Bo,NA
+2026-12-02 14:11:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211460,Atoumane Diagne,ACB,B,2,EUR_013667,"FERNANDO, BRUNO",Bo,NA
+2026-12-02 14:11:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20211460,Atoumane Diagne,ACB,C,1,EUR_014029,"IZUNDU, EBUKA",Dubtós,No el conec
+2026-12-02 14:12:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204158,Guillem Vives,ACB,A,3,EUR_004761,"MARINKOVIC, VANJA",Dolent,NA
+2026-12-02 14:12:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204158,Guillem Vives,ACB,B,1,EUR_010431,"MORGAN, JEREMY",Dubtós,No el conec
+2026-12-02 14:12:01,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20204158,Guillem Vives,ACB,C,2,EUR_006591,"NTILIKINA, FRANK",Bo,NA
+2026-12-02 14:12:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002869,Michael Ruzic,ACB,A,3,EUR_011231,"BLOSSOMGAME, JARON",Dubtós,NA
+2026-12-02 14:12:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002869,Michael Ruzic,ACB,B,2,EUR_014012,"LEAF, TJ",Dubtós,NA
+2026-12-02 14:12:46,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002869,Michael Ruzic,ACB,C,1,EUR_009664,"WILLIS, DEREK",Bo,NA
+2026-12-02 14:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210232,Kyle Kuric,ACB,A,2,EUR_004508,"OBST, ANDREAS",Bo,NA
+2026-12-02 14:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210232,Kyle Kuric,ACB,B,3,EUR_012720,"BROWN, STERLING",Bo,NA
+2026-12-02 14:13:04,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210232,Kyle Kuric,ACB,C,1,EUR_013402,"BLAKENEY, ANTONIO",Dubtós,No el conec tant no et podria dir al 100%
+2026-12-02 14:13:13,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_LCZ,"MOTIEJUNAS, DONATAS",EUROLIGA,A,3,ACB_20209934,Fran Guerra,Bo,NA
+2026-12-02 14:13:13,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_LCZ,"MOTIEJUNAS, DONATAS",EUROLIGA,B,2,ACB_20203955,Tornike Shengelia,Dolent,NA
+2026-12-02 14:13:13,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_LCZ,"MOTIEJUNAS, DONATAS",EUROLIGA,C,1,ACB_20212243,Olek Balcerowski,Bo,NA
+2026-12-02 14:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011247,"FELIZ, ANDRES",EUROLIGA,A,1,ACB_30001169,Tyler Kalinoski,Dolent,NA
+2026-12-02 14:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011247,"FELIZ, ANDRES",EUROLIGA,B,3,ACB_30005189,Eli Brooks,Bo,NA
+2026-12-02 14:13:40,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011247,"FELIZ, ANDRES",EUROLIGA,C,2,ACB_30001900,Darius Thompson,Bo,NA
+2026-12-02 14:13:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002443,Martinas Geben,ACB,A,1,EUR_004132,"THEIS, DANIEL",Bo,NA
+2026-12-02 14:13:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002443,Martinas Geben,ACB,B,3,EUR_001133,"SHENGELIA, TORNIKE",Dolent,NA
+2026-12-02 14:13:48,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30002443,Martinas Geben,ACB,C,2,EUR_008192,"TUBELIS, AZUOLAS",Dubtós,NA
+2026-12-02 14:14:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210254,Bojan Dubljevic,ACB,A,3,EUR_006760,"BONGA, ISAAC",Dolent,NA
+2026-12-02 14:14:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210254,Bojan Dubljevic,ACB,B,2,EUR_014127,"BRISSETT, O'SHAE J",Dolent,NA
+2026-12-02 14:14:18,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210254,Bojan Dubljevic,ACB,C,1,EUR_012687,"NIANG, SALIOU",Dolent,NA
+2026-12-02 14:14:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000294,Leo Meindl,ACB,A,2,EUR_011217,"TAYLOR, KAMERON",Dolent,NA
+2026-12-02 14:14:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000294,Leo Meindl,ACB,B,3,EUR_011836,"MIKE, ISIAHA",Dubtós,No el conec tant
+2026-12-02 14:14:36,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30000294,Leo Meindl,ACB,C,1,EUR_008985,"BOLMARO, LEANDRO",Bo,NA
+2026-12-02 14:15:35,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210498,Ludde Hakanson,ACB,A,3,EUR_014152,"SIMMONS, KOBI",Dubtós,NA
+2026-12-02 14:15:35,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210498,Ludde Hakanson,ACB,B,2,EUR_007032,"LO, MAODO",Dolent,NA
+2026-12-02 14:15:35,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20210498,Ludde Hakanson,ACB,C,1,EUR_012611,"HERRERA, SEBASTIAN",Dubtós,No conec
+2026-12-02 14:15:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003424,Killian Tillie,ACB,A,1,EUR_005713,"KURUCS, RODIONS",Bo,NA
+2026-12-02 14:15:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003424,Killian Tillie,ACB,B,2,EUR_011051,"SMAILAGIC, ALEN",Bo,NA
+2026-12-02 14:15:43,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_30003424,Killian Tillie,ACB,C,3,EUR_011927,"SLEVA, DUSTIN",Bo,NA
+2026-12-02 14:15:53,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011212,"OKOBO, ELIE",EUROLIGA,A,1,ACB_20212941,Dylan Ennis,Bo,NA
+2026-12-02 14:15:53,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011212,"OKOBO, ELIE",EUROLIGA,B,2,ACB_20209470,Lluís Costa,Dolent,NA
+2026-12-02 14:15:53,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",EUR_011212,"OKOBO, ELIE",EUROLIGA,C,3,ACB_30003990,Pepe Vildoza,Bo,NA
+2026-12-02 14:16:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,A,1,EUR_KLT,"HEURTEL, THOMAS",Bo,NA
+2026-12-02 14:16:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,B,3,EUR_014115,"MOORE, OMARI",Dubtós,NA
+2026-12-02 14:16:10,Jofre,"v2: 12 variables d'estil, filtre exterior-interior i ±7 cm (D26)",ACB_20212431,Dominik Mavra,ACB,C,2,EUR_010568,"JONES, CHRIS",Bo,NA
