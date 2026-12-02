@@ -1,7 +1,7 @@
 # PT2 · Dimensions d'estil i de nivell (ACB i Euroliga)
 # Decisions: D20 (z-scores dins de cada lliga i temporada, limitats a ±3),
 #            D21 (shrinkage beta-binomial amb el volum a la prior), D22 (llindar),
-#            D23 (usage a l'estil; rebot defensiu i taps per 100 possessions)
+#            D28 (3P% a la Dieta de tir), D23 (usage a l'estil; rebot defensiu i taps per 100 possessions)
 # Llegeix la taula per100 (analysis/03_possessions.R) i escriu `variables_z` i `dimensions`.
 library(tidyverse)
 library(DBI)
@@ -67,6 +67,7 @@ dimensions <- tribble(
   "t3_rati",         "Dieta de tir",        "estil",
   "tl_rati",         "Dieta de tir",        "estil",
   "faltes_reb_100",  "Dieta de tir",        "estil",   # D26
+  "t3_pct_eb",       "Dieta de tir",        "estil",   # D28
   "ast_pct",         "Creació",             "estil",
   "ast_perd",        "Creació",             "estil",
   "tov_pct",         "Creació",             "estil",   # D26
@@ -77,7 +78,6 @@ dimensions <- tribble(
   "faltes_100",      "Activitat defensiva", "estil",   # D26
   "usg",             "Pes a l'atac",        "estil",
   "ts_eb",           "Nivell",              "nivell",
-  "t3_pct_eb",       "Nivell",              "nivell",
   "tl_pct_eb",       "Nivell",              "nivell",
   "punts_100",       "Nivell",              "nivell",
   "pct_minuts",      "Nivell",              "nivell"

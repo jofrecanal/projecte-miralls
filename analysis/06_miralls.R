@@ -1,5 +1,5 @@
 # analysis/06_miralls.R
-# PT3 · Motor de miralls (D3, D22, D24, D25, D26)
+# PT3 · Motor de miralls (D3, D22, D24, D25, D26, D28)
 # - Distància euclidiana ponderada sobre els z-scores: cada dimensió pesa igual (D24).
 # - Distància total = 80% estil + 20% nivell (D3).
 # - Filtre de posició i alçada (D26): fora exterior <-> interior; alçada a ±7 cm
@@ -19,6 +19,7 @@ TEMPORADA    <- "2025-26"
 W_ESTIL      <- 0.8   # D3
 N_TOP        <- 3
 MARGE_ALCADA <- 7     # cm (D26)
+MARGE_ALER_INT <- 4   # cm: aler <-> interior (D28)
 
 con <- dbConnect(duckdb::duckdb(), "data/miralls.duckdb")
 
@@ -72,7 +73,13 @@ compatibles <- function(g1, g2) {
 }
 G <- outer(acb$grup, eur$grup, compatibles)
 H <- abs(outer(acb$alcada_cm, eur$alcada_cm, "-"))
-filtre <- function(marge) G & (is.na(H) | H <= marge)
+stopifnot(all(na.omit(unique(jug$grup)) %in% c("exterior", "aler", "interior")))
+aler_int <- outer(acb$grup, eur$grup, function(g1, g2)
+  !is.na(g1) & !is.na(g2) &
+    ((g1 == "aler" & g2 == "interior") | (g1 == "interior" & g2 == "aler")))
+# Aler <-> interior només amb alçada molt semblant, encara que s'ampliï el marge (D28)
+filtre <- function(marge) G & (is.na(H) | H <= marge) &
+  (!aler_int | (!is.na(H) & H <= MARGE_ALER_INT))
 
 # Cada direcció amplia el marge només per als seus propis jugadors:
 # permes_ae (files = jugadors de l'ACB) i permes_ea (columnes = jugadors de l'Euroliga)
@@ -166,9 +173,24 @@ parells_cognom <- inner_join(
   dobles |> filter(lliga == "EUROLIGA") |> transmute(eur_id = jugador_id, nom_eur = nom, codi, clau2),
   by = c("codi", "clau2"), relationship = "many-to-many")
 nous <- anti_join(parells_cognom, parells, by = c("acb_id", "eur_id"))
+# 5c. Àlies manuals: el mateix jugador amb noms diferents a cada lliga (D28)
+alies <- tibble::tribble(
+  ~nom_acb,      ~nom_eur,
+  "Edy Tavares", "TAVARES, WALTER")
+manuals <- alies |>
+  inner_join(vz |> filter(lliga == "ACB") |> select(acb_id = jugador_id, nom_acb = nom), by = "nom_acb") |>
+  inner_join(vz |> filter(lliga == "EUROLIGA") |> select(eur_id = jugador_id, nom_eur = nom), by = "nom_eur")
+if (nrow(manuals) < nrow(alies)) warning("Algun àlies manual no s'ha trobat")
 parells <- bind_rows(parells |> select(acb_id, nom_acb, eur_id, nom_eur),
-                     nous   |> select(acb_id, nom_acb, eur_id, nom_eur)) |>
+                     nous   |> select(acb_id, nom_acb, eur_id, nom_eur),
+                     manuals |> select(acb_id, nom_acb, eur_id, nom_eur)) |>
   distinct(acb_id, eur_id, .keep_all = TRUE)
+possibles <- inner_join(
+  dobles |> filter(lliga == "ACB") |> transmute(acb_id = jugador_id, nom_acb = nom, codi, cog = word(clau2, 1, -2)),
+  dobles |> filter(lliga == "EUROLIGA") |> transmute(eur_id = jugador_id, nom_eur = nom, codi, cog = word(clau2, 1, -2)),
+  by = c("codi", "cog"), relationship = "many-to-many") |>
+  anti_join(parells, by = c("acb_id", "eur_id"))
+if (nrow(possibles) > 0) { cat("\n== Possibles parells sense emparellar (revisar) ==\n"); print(possibles) }
 dup <- parells |> filter(duplicated(acb_id) | duplicated(eur_id))
 if (nrow(dup) > 0) { print(dup); warning("Hi ha jugadors emparellats més d'un cop") }
 
