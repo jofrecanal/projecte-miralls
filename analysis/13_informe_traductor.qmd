@@ -1,0 +1,154 @@
+con <- dbConnect(duckdb::duckdb(), "data/miralls.duckdb")---
+title: "PT4 · Traductor MVP: ACB ↔ Euroliga 2025-26"
+subtitle: "Com es tradueixen les estadístiques d'un jugador entre lligues"
+author: "Jofre Canal Ferrer"
+date: 2026-12-09
+lang: ca
+format:
+  html:
+    toc: true
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: configuracio
+#| include: false
+.libPaths(c(Sys.glob("../renv/library/*/R-*/*"), .libPaths()))
+knitr::opts_knit$set(root.dir = "..")
+```
+
+```{r}
+#| label: dades
+#| include: false
+library(tidyverse)
+library(DBI)
+
+con <- dbConnect(duckdb::duckdb(), "data/miralls.duckdb", read_only = TRUE)
+p100    <- dbGetQuery(con, "SELECT * FROM per100")
+vz      <- dbGetQuery(con, "SELECT jugador_id, t2_pct_eb, t3_pct_eb, tl_pct_eb FROM variables_z")
+parells <- dbGetQuery(con, "SELECT acb_id, eur_id, nom_acb FROM parells")
+trad    <- dbGetQuery(con, "SELECT * FROM traduccions")
+dbDisconnect(con, shutdown = TRUE)
+
+noms <- c(punts_100 = "Punts", reb_100 = "Rebots", assist_100 = "Assistències",
+          robatoris_100 = "Robatoris", taps_100 = "Taps", perdues_100 = "Pèrdues",
+          faltes_100 = "Faltes", t3_int_100 = "Triples intentats",
+          t2_pct_eb = "T2%", t3_pct_eb = "T3%", tl_pct_eb = "TL%")
+tipus <- ifelse(grepl("_pct_", names(noms)), "pct", "taxa"); names(tipus) <- names(noms)
+
+jug <- p100 |>
+  mutate(reb_100 = reb_of_100 + reb_def_100) |>
+  left_join(vz, by = "jugador_id") |>
+  filter(supera_llindar)
+suf <- function(df, s) rename_with(select(df, jugador_id, all_of(names(noms))),
+                                   ~ paste0(.x, s), -jugador_id)
+llarg <- parells |>
+  inner_join(suf(jug, "_ACB"), by = c("acb_id" = "jugador_id")) |>
+  inner_join(suf(jug, "_EUR"), by = c("eur_id" = "jugador_id")) |>
+  pivot_longer(-c(acb_id, eur_id, nom_acb),
+               names_to = c("stat", ".value"), names_pattern = "(.*)_(ACB|EUR)$")
+n_mostra <- n_distinct(llarg$acb_id)
+
+theme_set(theme_minimal(base_size = 12) +
+  theme(panel.grid.minor = element_blank(), plot.title.position = "plot",
+        strip.text = element_text(face = "bold")))
+```
+
+## La idea
+
+El traductor respon una pregunta: si un jugador de l'ACB jugués a l'Euroliga (o a l'inrevés), quins números faria? Per aprendre a traduir cal una mostra on es vegin els dos "idiomes" alhora. La tenim: els jugadors del Madrid, el Barça, el València i el Baskonia juguen totes dues competicions la mateixa temporada, amb el mateix equip. Són `r n_mostra` jugadors que superen el mínim de minuts a totes dues (D22, D25).
+
+## El mateix jugador a totes dues competicions
+
+```{r}
+#| label: taula-mitjanes
+llarg |>
+  group_by(stat) |>
+  summarise(ACB = mean(ACB), Euroliga = mean(EUR)) |>
+  mutate(canvi = if_else(tipus[stat] == "pct",
+                         sprintf("%+.1f punts", Euroliga - ACB),
+                         sprintf("%+.0f%%", 100 * (Euroliga / ACB - 1))),
+         stat = noms[stat]) |>
+  mutate(across(c(ACB, Euroliga), ~ round(.x, 1))) |>
+  rename(`Estadística (per 100 possessions o %)` = stat, `Canvi a l'Euroliga` = canvi) |>
+  knitr::kable(align = "lrrr")
+```
+
+La sorpresa és que el mateix jugador fa números molt semblants a totes dues competicions. A l'Euroliga dona més assistències i fa més faltes, i fa menys taps i robatoris, però els punts i el rebot gairebé no canvien.
+
+```{r}
+#| label: grafic-dispersio
+#| fig-height: 6
+#| fig-cap: "Cada punt és un jugador. Línia discontínua: el mateix valor a totes dues competicions. Línia contínua: la regressió que fa servir el traductor."
+llarg |>
+  filter(stat %in% c("punts_100", "assist_100", "reb_100", "taps_100")) |>
+  mutate(stat = factor(noms[stat], levels = noms[c("punts_100", "assist_100", "reb_100", "taps_100")])) |>
+  ggplot(aes(ACB, EUR)) +
+  geom_abline(linetype = "dashed", colour = "grey60") +
+  geom_smooth(method = "lm", se = FALSE, colour = "#eb6834", linewidth = 0.8) +
+  geom_point(colour = "#2a78d6", alpha = 0.7) +
+  facet_wrap(~ stat, scales = "free") +
+  labs(x = "ACB (per 100 possessions)", y = "Euroliga (per 100 possessions)")
+```
+
+## Com es tradueix
+
+Vaig comparar tres maneres de traduir, deixant fora un jugador cada vegada i prediint-lo amb els altres (validació LOO):
+
+- **Sense canvis:** el mateix valor a l'altra lliga (referència).
+- **Factor:** multiplicar pel quocient de les mitjanes (als percentatges, sumar-hi la diferència).
+- **Regressió:** una recta entre totes dues lligues, que té en compte que els valors extrems tendeixen a acostar-se a la mitjana.
+
+```{r}
+#| label: validacio
+prediu <- function(m, x, y, xn, tp) switch(m,
+  zero = xn,
+  factor = if (tp == "pct") xn + mean(y - x) else xn * mean(y) / mean(x),
+  regressio = { b <- coef(lm(y ~ x)); unname(b[1] + b[2] * xn) })
+rmse_loo <- function(x, y, tp) sapply(c("zero", "factor", "regressio"), function(m)
+  sqrt(mean(sapply(seq_along(x), function(i) y[i] - prediu(m, x[-i], y[-i], x[i], tp))^2)))
+
+llarg |>
+  group_by(stat) |>
+  group_modify(~ bind_rows(
+    as_tibble_row(rmse_loo(.x$ACB, .x$EUR, tipus[.y$stat])) |> mutate(direccio = "ACB → Euroliga"),
+    as_tibble_row(rmse_loo(.x$EUR, .x$ACB, tipus[.y$stat])) |> mutate(direccio = "Euroliga → ACB"))) |>
+  ungroup() |>
+  mutate(stat = noms[stat], across(zero:regressio, ~ round(.x, 2))) |>
+  select(Estadística = stat, Direcció = direccio, `Sense canvis` = zero,
+         Factor = factor, `Regressió` = regressio) |>
+  knitr::kable(caption = "Error de predicció (RMSE) amb validació LOO")
+```
+
+La regressió guanya o empata en la gran majoria de casos, i on perd és per molt poc. Per això el traductor fa servir la regressió per a totes les estadístiques (D31). Les millores respecte a no canviar res són petites, cosa que encaixa amb el que diu la taula de mitjanes.
+
+L'interval del 80% surt de la mateixa regressió (interval de predicció), i s'eixampla per als jugadors que queden fora del rang de la mostra. Per passar a estadístiques per partit, el traductor proposa els mateixos minuts per partit que a la lliga d'origen i fa servir el ritme de la lliga de destí; a l'app, l'usuari podrà canviar els minuts.
+
+## Exemples
+
+```{r}
+#| label: exemples
+format_int <- function(v, de, fins) sprintf("%.1f (%.1f – %.1f)", v, de, fins)
+trad |>
+  filter(grepl("Patty Mills|Huertas|HIFI", nom), tipus == "taxa") |>
+  mutate(text = format_int(valor_partit, de_partit, fins_partit),
+         stat = noms[stat],
+         jugador = sprintf("%s (%s → %s, %.0f min)", nom, lliga_origen, lliga_desti, min_partit)) |>
+  select(jugador, stat, text) |>
+  pivot_wider(names_from = jugador, values_from = text) |>
+  rename(`Per partit` = stat) |>
+  knitr::kable(align = "lrrr")
+```
+
+## Limitacions
+
+- **La mostra només té jugadors dels quatre equips grans.** El traductor ha après amb jugadors que ja són de nivell Euroliga. Per a un jugador d'un equip modest de l'ACB, la baixada a l'Euroliga segurament seria més gran. La mostra de jugadors que canvien de lliga (PT5) ho ha de corregir.
+- **Una sola temporada.** Amb `r n_mostra` jugadors, els intervals són amples i alguns jugadors queden fora del rang de la mostra (el `r round(100 * mean(trad$fora_de_rang))`% de les traduccions).
+- **Els percentatges de tir s'acosten molt a la mitjana**, perquè ja estan encongits (D21) i la regressió els hi torna a acostar. Es revisarà amb més temporades (PT6).
+- **El rol pot canviar entre competicions**, encara que el jugador i l'equip siguin els mateixos.
+
+*Codi: `analysis/12_traductor_mvp.R` (taula `traduccions`). Decisions D29-D32.*
