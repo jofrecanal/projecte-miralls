@@ -257,6 +257,8 @@ miralls <- bind_rows(m_ae, m_ea) |>
 
 if (any(!is.finite(miralls$d_total))) warning("Hi ha miralls amb distància infinita")
 dbWriteTable(con, "miralls", miralls, overwrite = TRUE)
+# Jugadors que juguen totes dues competicions, per al traductor (PT4, D29)
+dbWriteTable(con, "parells", parells, overwrite = TRUE)
 cat(sprintf("\n== Taula miralls: %d files (%d jugadors) ==\n",
             nrow(miralls), n_distinct(miralls$jugador_id)))
 
