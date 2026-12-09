@@ -6,19 +6,20 @@
 #   - zero: no canvia res (referència)
 #   - factor: multiplica per mitjana destí / mitjana origen (percentatges: suma la diferència)
 #   - regressio: recta destí = a + b · origen (recull la regressió a la mitjana)
-# L'interval surt dels errors LOO (percentils 10 i 90: interval del 80%).
-# Només llegeix.
+# Traductor (D31): regressió per a totes les estadístiques, amb interval de predicció del 80%
+# (s'eixampla per als jugadors fora del rang de la mostra). Passa a estadístiques per partit
+# amb els minuts per partit de la lliga d'origen i el ritme de la lliga de destí.
+# Escriu la taula `traduccions` a DuckDB.
 
 library(DBI)
 library(dplyr)
 library(tidyr)
 library(purrr)
 
-con <- dbConnect(duckdb::duckdb(), "data/miralls.duckdb", read_only = TRUE)
+con <- dbConnect(duckdb::duckdb(), "data/miralls.duckdb")
 p100    <- dbGetQuery(con, "SELECT * FROM per100")
 vz      <- dbGetQuery(con, "SELECT jugador_id, t2_pct_eb, t3_pct_eb, tl_pct_eb FROM variables_z")
 parells <- dbGetQuery(con, "SELECT acb_id, eur_id, nom_acb FROM parells")
-dbDisconnect(con, shutdown = TRUE)
 
 stats <- tibble::tribble(
   ~stat,           ~tipus,
@@ -89,28 +90,60 @@ cat("\n== Error de predicció (RMSE, validació LOO) per mètode ==\n")
 cat("(mitjanes: valor mitjà de la mostra a la lliga d'origen i a la de destí)\n")
 print(as.data.frame(taula))
 
-# --- 3. Exemple: traduir jugadors de l'ACB que no juguen l'Euroliga ---
-# Mètode triat per estadística = el de menys error LOO en direcció ACB -> Euroliga
-tria <- taula |> filter(direccio == "ACB -> Euroliga") |> select(stat, millor)
-int  <- res |> filter(direccio == "ACB -> Euroliga") |> select(stat, metode, q10, q90)
+# --- 3. Traductor (D31): regressió + interval de predicció del 80% ---
+ritme <- p100 |> group_by(lliga) |> summarise(ritme = 40 * sum(poss_pista) / sum(minuts))
+cat("\n== Ritme de cada lliga (possessions per 40 minuts) ==\n"); print(ritme)
 
-exemples <- jug |>
-  filter(lliga == "ACB", !jugador_id %in% parells$acb_id) |>
-  slice_max(punts_100, n = 3)
+rang <- llarg |> group_by(stat) |>
+  summarise(min_acb = min(ACB), max_acb = max(ACB), min_eur = min(EUR), max_eur = max(EUR))
 
-tradueix <- function(fila) {
-  map_dfr(seq_len(nrow(stats)), function(j) {
-    s <- stats$stat[j]; tp <- stats$tipus[j]
-    m <- tria$millor[tria$stat == s]
-    d <- llarg |> filter(stat == s)
-    v <- prediu(m, d$ACB, d$EUR, fila[[s]], tp)
-    q <- int |> filter(stat == s, metode == m)
-    tibble(stat = s, metode = m, acb = fila[[s]], euroliga = v,
-           de = max(v + q$q10, 0), fins = v + q$q90)
+tradueix_lliga <- function(orig) {
+  desti   <- setdiff(c("ACB", "EUROLIGA"), orig)
+  origen  <- jug |> filter(lliga == orig)
+  r_desti <- ritme$ritme[ritme$lliga == desti]
+  map_dfr(stats$stat, function(s) {
+    x  <- origen[[s]]
+    d  <- llarg |> filter(stat == s)
+    m  <- if (orig == "ACB") lm(EUR ~ ACB, data = d) else lm(ACB ~ EUR, data = d)
+    nd <- if (orig == "ACB") data.frame(ACB = x) else data.frame(EUR = x)
+    p  <- predict(m, nd, interval = "prediction", level = 0.8)
+    r  <- rang |> filter(stat == s)
+    lim <- if (orig == "ACB") c(r$min_acb, r$max_acb) else c(r$min_eur, r$max_eur)
+    tibble(jugador_id = origen$jugador_id, nom = origen$nom,
+           lliga_origen = orig, lliga_desti = desti, stat = s,
+           valor_origen = x, valor = p[, "fit"], de = pmax(p[, "lwr"], 0), fins = p[, "upr"],
+           fora_de_rang = x < lim[1] | x > lim[2],
+           min_partit = origen$min_partit, ritme_desti = r_desti)
   })
 }
-cat("\n== Exemples: jugadors de l'ACB traduïts a l'Euroliga (interval del 80%) ==\n")
-walk(seq_len(nrow(exemples)), function(i) {
-  cat("\n", exemples$nom[i], sprintf("(%.1f minuts per partit)\n", exemples$min_partit[i]))
-  print(as.data.frame(tradueix(exemples[i, ]) |> mutate(across(where(is.double), ~ round(.x, 1)))))
-})
+
+traduccions <- bind_rows(tradueix_lliga("ACB"), tradueix_lliga("EUROLIGA")) |>
+  left_join(stats, by = "stat") |>
+  mutate(
+    # Per partit: valor per 100 × possessions a pista (minuts × ritme de destí / 40) / 100
+    poss_partit = min_partit * ritme_desti / 40,
+    across(c(valor, de, fins), ~ if_else(tipus == "taxa", .x * poss_partit / 100, NA_real_),
+           .names = "{.col}_partit"),
+    temporada = "2025-26", metode = "regressio_pi80")
+
+dbWriteTable(con, "traduccions", traduccions, overwrite = TRUE)
+dbDisconnect(con, shutdown = TRUE)
+cat("\n== Taula traduccions:", nrow(traduccions), "files (",
+    n_distinct(traduccions$jugador_id), "jugadors ) ==\n")
+cat("Traduccions fora del rang de la mostra:",
+    round(100 * mean(traduccions$fora_de_rang)), "%\n")
+
+# --- 4. Exemples ---
+cat("\n== Comprovació: punts per 100 de Forrest i Huertas ==\n")
+print(jug |> filter(grepl("Forrest|Huertas", nom)) |> select(nom, punts_100) |>
+        mutate(punts_100 = round(punts_100, 3)))
+
+mostra_jugador <- function(patro) {
+  d <- traduccions |> filter(grepl(patro, nom))
+  cat("\n", d$nom[1], ":", d$lliga_origen[1], "->", d$lliga_desti[1],
+      sprintf("(%.1f minuts per partit)\n", d$min_partit[1]))
+  print(as.data.frame(d |> select(stat, valor_origen, valor, de, fins, valor_partit, de_partit,
+                                  fins_partit, fora_de_rang) |>
+                        mutate(across(where(is.double), ~ round(.x, 1)))))
+}
+walk(c("Patty Mills", "Huertas", "HIFI"), mostra_jugador)
